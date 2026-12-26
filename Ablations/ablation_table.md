@@ -1,4 +1,4 @@
-# Phase-1 Architecture Benchmarking & Ablation Study
+# Architecture Benchmarking & Ablation Study
 
 | Model / Variant | Params (M) | T1 F1 (%) | AUROC (%) | T2 mF1 (%) | Gated mF1 (%) | Loc@1 (%) | Loc@5 (%) | MRR | Lat (ms/g) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
